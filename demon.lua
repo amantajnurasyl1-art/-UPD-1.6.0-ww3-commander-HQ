@@ -1,0 +1,3 @@
+print("WW3 COMMAND HQ")
+print("BALANCE: $100,000,000,000")
+print("AUTO MONEY: DEMO")
